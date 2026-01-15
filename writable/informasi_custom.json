@@ -1,0 +1,47 @@
+{
+    "jadwal": {
+        "Senin": {
+            "jenis": "Libur",
+            "pagi": "",
+            "sore": "",
+            "libur": true
+        },
+        "Selasa": {
+            "jenis": "Anorganik",
+            "pagi": "06:00",
+            "sore": "16:30",
+            "libur": false
+        },
+        "Rabu": {
+            "jenis": "Organik",
+            "pagi": "06:00",
+            "sore": "16:30",
+            "libur": false
+        },
+        "Kamis": {
+            "jenis": "Anorganik",
+            "pagi": "06:00",
+            "sore": "16:30",
+            "libur": false
+        },
+        "Jumat": {
+            "jenis": "Organik",
+            "pagi": "06:00",
+            "sore": "16:30",
+            "libur": false
+        },
+        "Sabtu": {
+            "jenis": "Campur",
+            "pagi": "07:00",
+            "sore": "17:00",
+            "libur": false
+        },
+        "Minggu": {
+            "jenis": "Libur",
+            "pagi": "",
+            "sore": "",
+            "libur": true
+        }
+    },
+    "video_url": "https:\/\/www.youtube.com\/embed\/37Yj84NjCGU"
+}
